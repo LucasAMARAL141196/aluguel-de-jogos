@@ -88,7 +88,7 @@ Depois, abra o arquivo `index.html` no navegador (clique duas vezes nele ou use 
 ## 🔮 Próximos passos
 
 - [ ] Exibir o contador de jogos alugados na própria página, e não só no console
-- [ ] Corrigir o contador: começar contando o jogo que já inicia alugado e diminuir ao devolver
+- [x] Corrigir o contador: começar contando o jogo que já inicia alugado e diminuir ao devolver
 - [ ] Validar a resposta do `prompt` (aceitar só números)
 - [ ] Guardar os jogos em um array de objetos e gerar os cards com JavaScript
 - [ ] Trocar `alert`, `confirm` e `prompt` por mensagens na própria página
