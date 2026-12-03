@@ -1,4 +1,4 @@
-let jogosAlugados = 0;
+let jogosAlugados = document.querySelectorAll('.dashboard__item__img--rented').length;
 
 function contarExibirJogosAlugados() {
     console.log(`Total de jogos alugados: ${jogosAlugados}`);
@@ -15,6 +15,7 @@ function alterarStatus(id) {
         imagem.classList.remove('dashboard__item__img--rented');
         botao.classList.remove('dashboard__item__button--return');
         botao.textContent = "Alugar";
+        jogosAlugados--;
         alert(`Você devolveu o jogo: ${nomeJogo.textContent}`);
     } else {
         // Confirmação antes de alugar
