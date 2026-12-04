@@ -11,6 +11,10 @@
   <img src="https://img.shields.io/badge/Projeto-Acad%C3%AAmico-blue?style=for-the-badge" alt="Projeto acadêmico">
 </p>
 
+<p align="center">
+  <a href="https://lucasamaral141196.github.io/aluguel-de-jogos/">🔗 <b>Acesse o projeto online</b></a>
+</p>
+
 ---
 
 ## 📌 Sobre o projeto
